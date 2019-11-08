@@ -28,13 +28,14 @@ Micro release
 A micro release takes place always in a ``maintenance/<majog>.<minor>.x`` branch. So before making a minor release make sure that the necessary PRs commits are cherry-picked from the master branch onto the maintenance branch.
 
 1. Create a PR against the related maintenance branch.
-2. Update the changelog
+2. Update the changelog.
 3. Wait for the tests to pass and merge PR
 4. Create a new PR against the maintenance branch.
 5. (one commit) Set the ``IS_RELEASED`` constant in ``setup.py`` to ``True``. 
 6. Wait for the tests to pass and merge PR
 7. Create a new PR against the maintenance branch.
-8. (one commit) Bump the version to the next micro version and set ``IS_RELEASED`` constant in ``setup.py`` to ``False``. 9. Wait for the tests to pass and merge PR
+8. (one commit) Bump the version to the next micro version and set ``IS_RELEASED`` constant in ``setup.py`` to ``False``. 
+9. Wait for the tests to pass and merge PR
 10. Tag the release commit (use ``git tag -a``) and push the new tag to github.
 
 Major/Minor release
@@ -42,14 +43,15 @@ Major/Minor release
 
 Major and Minor releases take place in the master branch:
 
-1. Create a PR against the master
-2. Update the changelog
+1. Create a PR against the master.
+2. Update the changelog.
 3. Wait for the tests to pass and merge PR
 4. Create a new PR against the master branch.
 5. (one commit) Set the ``IS_RELEASED`` constant in ``setup.py`` to ``True``. 
-6. Wait for the tests to pass and merge PR
+6. Wait for the tests to pass and merge PR.
 7. Create a new PR against the master branch.
-8. (one commit) Bump the version to the next minor version and set ``IS_RELEASED`` constant in ``setup.py`` to ``False``. 9. Wait for the tests to pass and merge PR
+8. (one commit) Bump the version to the next minor version and set ``IS_RELEASED`` constant in ``setup.py`` to ``False``. 
+9. Wait for the tests to pass and merge PR.
 10. Tag the release commit (use ``git tag -a``) and push the new tag to github.
 
 Post release
@@ -57,11 +59,11 @@ Post release
 
 As soon as a release has been approved. The following tasks need to take place.
 
-2. Copy the release notes in the the `GitHub tag release notes <https://github.com/enthought/edm/tags>`_.
-3. Update the on-line documentation.
-5. Send a release announcement. 
-6. If release was a minor or major release create the related ``maintenance`` branch. 
-7. If release was a micro release then create a PR to forward port the release note commits into master.
+1. Copy the release notes in the the `GitHub tag release notes <https://github.com/enthought/edm/tags>`_.
+2. Update the on-line documentation.
+3. Send a release announcement. 
+4. If release was a minor or major release create the related ``maintenance`` branch. 
+5. If release was a micro release then create a PR to forward port the release note commits into master.
 
 Update documentation
 --------------------
