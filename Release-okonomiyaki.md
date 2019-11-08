@@ -69,7 +69,7 @@ Update documentation
 On a clean repo we checkout the release tag::
 
   rm -rf ./doc_staging
-  git clone --branch=gh-pages git@github.com:enthought/edm.git doc_staging
+  git clone --branch=gh-pages git@github.com:enthought/okonomiyaki.git doc_staging
   python setup.py build_sphinx
   cp -a build/sphinx/html/. ./doc_staging/
   cd doc_staging
