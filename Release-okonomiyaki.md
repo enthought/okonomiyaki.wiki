@@ -34,8 +34,7 @@ A micro release takes place always in a ``maintenance/<majog>.<minor>.x`` branch
 5. (one commit) Set the ``IS_RELEASED`` constant in ``setup.py`` to ``True``. 
 6. Wait for the tests to pass and merge PR
 7. Create a new PR against the maintenance branch.
-8. (one commit) Bump the version to the next micro version and set ``IS_RELEASED`` constant in ``setup.py`` to ``False``. Update the PREVIOUS_VERSION variable to the hash of the previous version in the maintenance branch.
-9. Wait for the tests to pass and merge PR
+8. (one commit) Bump the version to the next micro version and set ``IS_RELEASED`` constant in ``setup.py`` to ``False``. 9. Wait for the tests to pass and merge PR
 10. Tag the release commit (use ``git tag -a``) and push the new tag to github.
 
 Major/Minor release
@@ -50,8 +49,7 @@ Major and Minor releases take place in the master branch:
 5. (one commit) Set the ``IS_RELEASED`` constant in ``setup.py`` to ``True``. 
 6. Wait for the tests to pass and merge PR
 7. Create a new PR against the master branch.
-8. (one commit) Bump the version to the next minor version and set ``IS_RELEASED`` constant in ``setup.py`` to ``False``. Update the PREVIOUS_VERSION variable to the hash of the previous version in the master branch.
-9. Wait for the tests to pass and merge PR
+8. (one commit) Bump the version to the next minor version and set ``IS_RELEASED`` constant in ``setup.py`` to ``False``. 9. Wait for the tests to pass and merge PR
 10. Tag the release commit (use ``git tag -a``) and push the new tag to github.
 
 Post release
@@ -61,48 +59,9 @@ As soon as a release has been approved. The following tasks need to take place.
 
 2. Copy the release notes in the the `GitHub tag release notes <https://github.com/enthought/edm/tags>`_.
 3. Update the on-line documentation.
-4. Build the edm installers.
 5. Send a release announcement. 
 6. If release was a minor or major release create the related ``maintenance`` branch. 
 7. If release was a micro release then create a PR to forward port the release note commits into master.
-
-Release notes
--------------
-
-Release notes are stored for each minor release in `docs/release <https://github.com/enthought/edm/tree/master/doc/release>`_. The files are formatted as rst text following the templates bellow:
-
-```
-<version> (<date>)
-==================
-
-<release description>
-
-Highlights
-----------
-<important features and capabilities e.g. support hard linking>
-
-Enhancements
-------------
-<improvments e.g additonal options to commands>
-
-Doc
----
-<documentation releated items>
-
-Bug fixes
----------
-<bug fixes>
-   
-Internal
---------
-<changes to tests, requirements and low level internal edm behaviour>
-
-```
-
-.. note::
-   - A release should have at least one of ``Highlights``, ``Enhancements``, ``Doc``, ``Bug fixes``, ``Internal``. 
-   - Micro releases are inserted at the top of the releated minor release file.
-   - New minor release files need to be added in the `doc/source/dev/history.rst <https://github.com/enthought/edm/blob/master/doc/source/dev/history.rst>`_ file
 
 Update documentation
 --------------------
