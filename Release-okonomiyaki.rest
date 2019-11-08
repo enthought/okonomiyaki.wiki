@@ -66,7 +66,9 @@ As soon as a release has been approved. The following tasks need to take place.
 Update documentation
 --------------------
 
-On a clean repo we checkout the release tag::
+On a clean repo we checkout the release tag
+
+::
 
   rm -rf ./doc_staging
   git clone --branch=gh-pages git@github.com:enthought/okonomiyaki.git doc_staging
